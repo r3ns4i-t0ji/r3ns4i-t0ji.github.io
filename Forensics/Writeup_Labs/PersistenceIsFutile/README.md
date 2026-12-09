@@ -100,5 +100,5 @@ Kiểm tra `/etc/passwd` phát hiện account gnats có thuộc tính bất thư
 ![image](https://hackmd.io/_uploads/ByGYTaEsfg.png)
 dùng `grep -i "/bash"` để xem user nào có thể dùng shell
 ![image](https://hackmd.io/_uploads/rJV06aVjfe.png)
-Primary group của gnats bị thay đổi thành GID 0 (root group), tạo ra quyền group-level bất thường và là một dấu hiệu compromise.
+Primary group của gnats bị thay đổi thành GID 0 (root group), tạo ra quyền group-level bất thường và là một IOC.
 ![image](https://hackmd.io/_uploads/BkezAaEsMx.png)
