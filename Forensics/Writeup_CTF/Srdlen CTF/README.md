@@ -11,7 +11,7 @@ Bài này cho 1 file qcow2
 
 - **L1/L2 Tables**: Các bảng chỉ mục giúp hệ điều hành tìm thấy dữ liệu nằm ở đâu trên đĩa ảo.
 
-- **Data Clusters**: Các khối dữ liệu thực tế của hệ điều hành (trong trường hợp bài CTF của bạn là các file của MS-DOS).
+- **Data Clusters**: Các khối dữ liệu thực tế của hệ điều hành.
 
 Vì 7z có chức năng Filesystem Parsers để phân tích các file ảnh đĩa nên em sẽ dùng nó để phân tích
 
